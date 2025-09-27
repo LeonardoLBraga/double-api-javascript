@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+
+# Logs
+pnpm-debug.log*
+
+# Diretórios de build/test
+coverage/
+dist/
